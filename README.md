@@ -1,0 +1,2 @@
+# frills
+no-frills CMS.
